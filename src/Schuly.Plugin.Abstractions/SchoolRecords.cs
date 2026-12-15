@@ -34,6 +34,9 @@ namespace Schuly.Plugin.Abstractions
     {
         /// <summary>The class average the school reports for the exam, when it publishes one.</summary>
         public decimal? ClassAverage { get; init; }
+
+        /// <summary>The school classes the course is taught to (e.g. BW23a), when the school says; Schuly uses them to file the grade under the right class.</summary>
+        public IReadOnlyList<string>? ClassNames { get; init; }
     }
 
     /// <summary>An exam that may not have a grade yet. Matches the exam a <see cref="GradeRecord"/> with the same <see cref="Subject"/> and <see cref="Name"/> creates.</summary>
